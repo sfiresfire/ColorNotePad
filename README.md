@@ -89,13 +89,12 @@ The launcher is named:
 ```text
 ToolPad.desktop
 ```
-Bash -$whoami :
+Bash Whoami:
 
 ```text
--$ whoami
-(ExampleName) 
+whoami 
 ```
-### Be Sure to manually name your username to the script below
+### Be Sure to manually name your whoami/(ExampleName) to the script below
 
 
 ### Create the Desktop Launcher
