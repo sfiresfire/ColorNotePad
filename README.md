@@ -89,7 +89,11 @@ The launcher is named:
 ```text
 ToolPad.desktop
 ```
+The launcher is named:
 
+```text
+ToolPad.desktop
+```
 It uses the following settings:
 
 - **Application:** ColorNotepad
