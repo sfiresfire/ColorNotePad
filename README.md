@@ -79,29 +79,6 @@ ColorNotepad/
 - `toolpad_icon.png` — Desktop application icon.
 - `README.md` — Project documentation.
 
-## Requirements
-
-- Kali Linux
-- Python 3
-- Tkinter
-
-## Installation
-
-Make sure Python and Tkinter are installed:
-
-```bash
-sudo apt update
-sudo apt install python3 python3-tk
-```
-
-## Running ColorNotepad
-
-Open a terminal and enter:
-
-```bash
-cd ~/ColorNotepad
-python3 ToolPad_fixed2.py
-```
 
 ## Desktop Launcher
 
