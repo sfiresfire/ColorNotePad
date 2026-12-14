@@ -89,10 +89,10 @@ The launcher is named:
 ```text
 ToolPad.desktop
 ```
-The launcher is named:
+Bash :whoami (username):
 
 ```text
-ToolPad.desktop
+ExampleName 
 ```
 It uses the following settings:
 
