@@ -94,7 +94,7 @@ Bash Whoami:
 ```text
 whoami 
 ```
-### Be Sure to manually name your whoami/(ExampleName) to the script below
+### Be sure to manually add your whoami/(ExampleName) to the script below
 
 
 ### Create the Desktop Launcher
