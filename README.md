@@ -25,6 +25,11 @@ Clone the repository:
 ```Green Code
 git clone https://github.com/sfiresfire/ColorNotepad.git
 ```
+## Open Terminal
+```bash
+sudo apt update
+sudo apt install python3 python3-tk
+```
 
 Go into the project folder:
 
