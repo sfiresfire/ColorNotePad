@@ -62,14 +62,6 @@ This project is open source and can be modified and improved by anyone.
 * Additional editing tools
 * Custom themes
 
-## License
-
-This project is currently available for personal and educational use.
-# ColorNotepad
-
-A Python desktop notepad application for Kali Linux.
-
-## Project Files
 
 ```text
 ColorNotepad/
