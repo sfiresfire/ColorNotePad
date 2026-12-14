@@ -22,7 +22,7 @@ A simple Python notepad application with a colorful interface and useful text-ed
 
 Clone the repository:
 
-```bash
+```Green Code
 git clone https://github.com/YOUR-USERNAME/ColorNotepad.git
 ```
 
