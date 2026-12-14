@@ -3,6 +3,13 @@
 A simple Python notepad application with a colorful interface and useful text-editing features.
 
 <img width="1366" height="768" alt="Screenshot_2026-09-07_21_42_53" src="https://github.com/user-attachments/assets/42657794-4e4d-4cc0-8ffe-0c647c3c04b5" />
+
+## About
+
+ColorNotepad is a Python-based notepad project designed to provide a simple and easy-to-use text editor with a colorful interface.
+
+This project is open source and can be modified and improved by anyone.
+
 ## Features
 
 * 📝 Create and edit text
@@ -50,12 +57,6 @@ ColorNotepad/
 ├── ToolPad_fixed2.py
 └── README.md
 ```
-
-## About
-
-ColorNotepad is a Python-based notepad project designed to provide a simple and easy-to-use text editor with a colorful interface.
-
-This project is open source and can be modified and improved by anyone.
 
 ## Future Improvements
 
