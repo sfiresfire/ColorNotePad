@@ -89,17 +89,14 @@ The launcher is named:
 ```text
 ToolPad.desktop
 ```
-Bash :whoami (username):
+Bash -$whoami :
 
 ```text
-ExampleName 
+-$ whoami
+(ExampleName) 
 ```
-It uses the following settings:
+### Be Sure to manually name your username to the script below
 
-- **Application:** ColorNotepad
-- **Program:** `ToolPad_fixed2.py`
-- **Icon:** `toolpad_icon.png`
-- **Terminal:** Disabled
 
 ### Create the Desktop Launcher
 
@@ -114,9 +111,9 @@ Version=1.0
 Type=Application
 Name=ColorNotepad
 Comment=Colorful Python Notepad
-Exec=python3 /home/housegeeky/ColorNotepad/ToolPad_fixed2.py
-Path=/home/housegeeky/ColorNotepad
-Icon=/home/housegeeky/ColorNotepad/toolpad_icon.png
+Exec=python3 /home/ExampleName/ColorNotepad/ToolPad_fixed2.py
+Path=/home/ExampleName/ColorNotepad
+Icon=/home/ExampleName/ColorNotepad/toolpad_icon.png
 Terminal=false
 Categories=Utility;
 StartupNotify=true
@@ -131,7 +128,7 @@ You can now launch ColorNotepad by double-clicking its desktop icon.
 ## Project Location
 
 ```text
-/home/housegeeky/ColorNotepad/
+/home/ExampleName/ColorNotepad/
 ```
 
 ## Important
